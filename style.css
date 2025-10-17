@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 10px;
+}
+input {
+    margin: 5px;
+    padding: 5px;
+    width: 100px;
+}
+button {
+    padding: 8px 12px;
+    margin: 10px 0;
+    cursor: pointer;
+}
+#results {
+    margin-top: 15px;
+    background: #f3f3f3;
+    padding: 10px;
+    border-radius: 8px;
+}
+canvas {
+    margin-top: 20px;
+}

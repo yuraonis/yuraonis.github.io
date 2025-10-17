@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Чисельне розв'язання рівняння</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Розв'язання рівняння 1.8x² - sin(10x) = 0</h2>
+
+  <label>Початок інтервалу (a):</label>
+  <input type="number" id="a" value="-1"><br>
+
+  <label>Кінець інтервалу (b):</label>
+  <input type="number" id="b" value="1"><br>
+
+  <label>Початкове наближення (x₀):</label>
+  <input type="number" id="x0" value="0.5"><br>
+
+  <label>Точність (ε):</label>
+  <input type="number" id="eps" value="0.0001" step="0.0001"><br>
+
+  <button id="solveButton">Розв'язати</button>
+
+  <div id="results"></div>
+
+  <canvas id="chart" width="700" height="400"></canvas>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="script.js"></script>
+</body>
+</html>
